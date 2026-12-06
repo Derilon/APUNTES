@@ -1,5 +1,4 @@
 views:
   - type: table
     name: View
-  - type: table
-    name: View 2
+    order: []
